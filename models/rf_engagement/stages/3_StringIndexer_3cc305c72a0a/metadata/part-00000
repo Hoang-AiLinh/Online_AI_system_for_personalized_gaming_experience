@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1765619968617,"sparkVersion":"3.5.4","uid":"StringIndexer_3cc305c72a0a","paramMap":{"handleInvalid":"skip","inputCol":"GameGenre","outputCol":"GameGenre_idx"},"defaultParamMap":{"handleInvalid":"error","stringOrderType":"frequencyDesc","outputCol":"StringIndexer_3cc305c72a0a__output"}}
