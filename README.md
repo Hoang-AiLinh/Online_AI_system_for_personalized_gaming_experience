@@ -109,9 +109,13 @@ This project is available for educational purposes.
 
 ## 👥 Authors
 
-Big Data Project - Real-time Analytics System
+Nguyễn Hoàng Ái Linh
 
-## 🙏 Acknowledgments
+## 🤝 Contributors
+
+Trần Long Vũ
+
+## Acknowledgments
 
 - Apache Spark community
 - Debezium project
